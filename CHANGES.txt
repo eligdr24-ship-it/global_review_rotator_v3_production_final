@@ -1,0 +1,13 @@
+Global Review Rotator v3.0 Production
+
+- Added submitted link field to simple user page.
+- Added reminder popup if submitted link is empty.
+- Changed premium users to Operator 1, Operator 2, Operator 3, Operator 4.
+- Removed premium user menu from premium dashboards.
+- Added operator menu to admin dashboard only.
+- Added multi-sheet Excel upload support.
+- Added fair distribution by business/source sheet.
+- Added business tab analytics in admin dashboard.
+- Added operator leaderboard.
+- Added Excel report export.
+- Added undo last done.
